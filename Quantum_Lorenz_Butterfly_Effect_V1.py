@@ -53,9 +53,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -3915,17 +3915,17 @@ First Wing Separation | Exact Global MAP
 loto7_4744_k103.csv
 VALIDACIJA | NLL 16.54771238
 TEST       | NLL 16.55163271
-NEXT       | 03 05 06 11 15 16 38
+NEXT       | 03 x 06 y 15 z 38
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | NLL 16.54875697
 TEST       | NLL 16.54873268
-NEXT       | 07 11 31 33 34 38 39
+NEXT       | 07 x 31 y 34 z 39
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | NLL 16.54662706
 TEST       | NLL 16.54739625
-NEXT       | 03 06 08 16 18 30 34
+NEXT       | 03 x 08 y 18 z 34
 
 ==================================================================
 """
